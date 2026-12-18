@@ -1,0 +1,6 @@
+{
+  "name": "Kapitan Moy Building — Marikina Cultural Heritage Archive",
+  "description": "Digital monograph exploring the history, Bahay na Bato architecture, and shoemaking heritage of the Kapitan Moy Building in Marikina City, Philippines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
